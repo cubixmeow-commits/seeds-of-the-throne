@@ -17,7 +17,7 @@ Show Samuel's control without erasing the responsibility, differences, and possi
 
 Samuel controls the interpretive environment and identifies Sylvan as the target. He does not control minds. Each leader still decides whether to believe the identification, investigate it, order action, protect followers, or refuse.
 
-Konrad eventually commits himself and his groups to Sylvan's exposure plan. Aiden's independent response remains unresolved.
+Konrad eventually commits himself and his groups to Sylvan's exposure plan. Aiden is exposed sabotaging Sylvan to cover the breeding scandal; his independent response after that exposure remains unresolved.
 
 Source: [[01 Sessions/Daily/2026-09-19 - Existing Prophecy Endgame Expansion]].
 

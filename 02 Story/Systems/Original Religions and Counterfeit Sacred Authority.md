@@ -45,7 +45,7 @@ Sylvan's refusal breaks the assigned role. Samuel must revise his application in
 
 Konrad's commitment to expose Samuel therefore requires more than changing military allegiance. He must separate the order's faith from Samuel's counterfeit interpretive authority, open the records, and surrender the exclusive power to declare who divine purpose requires the group to attack.
 
-Aiden's response remains independent and unresolved.
+Aiden is exposed sabotaging Sylvan to cover the breeding scandal; his response after that exposure remains independent and unresolved.
 
 ## Required distinctions
 

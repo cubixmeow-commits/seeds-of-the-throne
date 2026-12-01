@@ -1,7 +1,7 @@
 ---
 type: context
 status: active
-updated: 2026-09-28
+updated: 2026-12-01
 ---
 
 ## Controlling direction — November 20: Aiden the gatekeeper (revises November 15 in part)
@@ -101,7 +101,7 @@ Sources: [[01 Sessions/Daily/2026-09-19 - Counterfeit Divine Authority]], [[02 S
 
 After the Great War, Samuel uses story functionality, false autonomy, and Konrad-authorized reactivation to keep Konrad and Aiden inside separate altered realities organized around prophecy, restored dominance, and victory over rivals. Their distinct false narratives can overlap across the planets: Aiden is physically on Sylvan's Planet Three in the endgame; Konrad’s prior Planet Two endgame placement remains possible; Planet Three’s replay is not evidence of his physical move. The physical environments and consequences remain real. Samuel controls important parts of their story layers, not the governing colonization process.
 
-In the endgame, Samuel tries to repeat the same trap against Sylvan. He tells Konrad and Aiden that Sylvan is the enemy described by the existing prophecy and that defeating him will complete their promised recovery. They target Sylvan before the live repetition, Resistance evidence, and reactivation record reveal how Samuel captured their group and used its apparent independence to recruit other leaders. This exposure supplies the causal route into Konrad's already established commitment to Sylvan's plan. Aiden's decision after exposure remains unresolved.
+In the endgame, Samuel tries to repeat the same trap against Sylvan. He tells Konrad and Aiden that Sylvan is the enemy described by the existing prophecy and that defeating him will complete their promised recovery. They target Sylvan before the live repetition, Resistance evidence, and reactivation record reveal how Samuel captured their group and used its apparent independence to recruit other leaders. This exposure supplies the causal route into Konrad's already established commitment to Sylvan's plan. Aiden's decision after exposure remains unresolved. (Bounded by the November 20 direction at the head of this file: Aiden's endgame exposure, caught sabotaging Sylvan to cover the breeding scandal, is decided; only his response after it is open.)
 
 Sources: [[01 Sessions/Daily/2026-09-19 - Altered Reality Repetition Trap]], [[07 QA/2026-09-19 - Altered Reality Endgame Reassessment]].
 
@@ -147,7 +147,7 @@ RW-01 through RW-10 remain accepted foundation and are not reopened by this cons
 
 The former Wildlife Meme Adventures public-photography project is now **Seeds of the Throne: Surface Archive**. Authentic wildlife and environmental photography becomes positive, accessible, story-inspired evidence that the engineered colonization environment grew into a genuine living home. The default tone is affectionate, observant, lightly funny, and life affirming rather than criminal or prosecutorial. The active visual and writing rules are in [[05 Public/Wildlife Meme Adventures/SURFACE-ARCHIVE-DIRECTION]].
 
-The series now uses a formal consistency-and-variation contract. The title hierarchy, crown or throne mark, antique-gold archival linework, palette family, restrained system geometry, sparse registration nodes, photograph dominance, and phone-size readability remain recognizable. Each photograph must independently determine its crop, layout, graphic metaphor, palette balance, and note treatment, with at least three meaningful variables changed from the previous record. Approved compressed references and prompt rules live in [[skills/create-seeds-images/references/surface-archive-system]]. Real capture provenance stays in the private episode record; readable real place names and logos are removed from in-world images.
+The series now uses a formal consistency-and-variation contract. The title hierarchy, crown or throne mark, antique-gold archival linework, palette family, restrained system geometry, sparse registration nodes, photograph dominance, and phone-size readability remain recognizable. Each photograph must independently determine its crop, layout, graphic metaphor, palette balance, and note treatment, with at least three meaningful variables changed from the previous record. Approved compressed references and prompt rules live in the surface-archive-system reference, which moved with this skill's other support files to the author's Mac on 2026-11-07 (see `skills/create-seeds-images/ASSETS-MOVED.md`). Real capture provenance stays in the private episode record; readable real place names and logos are removed from in-world images.
 
 ## September 9 workflow and assessment reset
 

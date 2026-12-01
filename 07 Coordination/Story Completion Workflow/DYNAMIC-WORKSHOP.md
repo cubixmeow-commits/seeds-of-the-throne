@@ -1,16 +1,20 @@
 ---
 type: canonical-dynamic-workshop
 status: active
-updated: 2026-09-28
+updated: 2026-12-01
 update_rule: update after every desktop assessment
 supersedes_active_questions: Book One Architecture Workshop, Endgame Workshop, Reveal Chain Mechanics Workshop, Reassessment Workshop
 ---
 
 # Dynamic Story Workshop
 
+## Latest author decision — November 20: Aiden the gatekeeper (revises November 15)
+
+**Aiden did not go through the same process as Sylvan.** His charge, almost a century before Sylvan, was to shut Samuel Franklin and George White out, and he let them in. Samuel controls George White outright and used him as the face and instrument; the way in was seduction: drugs, perversions, and lies. Aiden secretly joined the contained criminals and lied to Konrad for almost a century that he had resisted and won them their own group; Konrad restarted the breeding program on that lie and Samuel took control through it. Aiden is exposed at the end sabotaging Sylvan to cover the breeding scandal; what he does after exposure remains open. The mirror is a contrast of outcomes, not ordeals. The November 15 section below is retained with its Aiden wording corrected to this direction. See [[01 Sessions/Daily/2026-11-20 - Aiden the Gatekeeper - Seduction and the Letting In]] and QA C-044.
+
 ## Latest author decision — November 15: chips removed, Aiden mirror
 
-**The chips are removed entirely.** No implants, chip trials, removals, or surgical proof exist in the story. George and Aiden work, as they believe, through the built-in functionality of the universe and the human-built wireless technology with older-generation extended minds, like Sylvan; Samuel's fraud is staged superiority (staged effects, controlled access, supplied interpretation), and Konrad knowingly backed that claim and later discloses the staging method after discovering the breeding sabotage. **Aiden is Sylvan's mirror:** the same process a generation earlier, worst-case failure against Sylvan's best-case success; he broke after the Great War, joined the contained criminals, lied that he had resisted and won his group its own autonomy, and is exposed sabotaging Sylvan at the end. EGI-01 is superseded and replaced below; every chip reference in the September sections of this file is historical. See [[01 Sessions/Daily/2026-11-15 - Chips Removed and the Aiden Mirror]] and [[02 Story/Systems/The Process Mirror - Sylvan and Aiden]].
+**The chips are removed entirely.** No implants, chip trials, removals, or surgical proof exist in the story. George and Aiden work, as they believe, through the built-in functionality of the universe and the human-built wireless technology with older-generation extended minds, like Sylvan; Samuel's fraud is staged superiority (staged effects, controlled access, supplied interpretation), and Konrad knowingly backed that claim and later discloses the staging method after discovering the breeding sabotage. **Aiden is Sylvan's mirror** (revised 2026-11-20, see the direction above): a contrast of outcomes, not ordeals. He did not run the same process; sent in almost a century earlier to shut Samuel and George out, he let them in, joined the contained criminals, lied that he had resisted and won his group its own autonomy, and is exposed sabotaging Sylvan at the end. EGI-01 is superseded and replaced below; every chip reference in the September sections of this file is historical. See [[01 Sessions/Daily/2026-11-15 - Chips Removed and the Aiden Mirror]] and [[02 Story/Systems/The Process Mirror - Sylvan and Aiden]].
 
 ## Latest author direction — one free flowing first stage
 
@@ -108,7 +112,7 @@ These gates precede the older EGI proof and scene questions; those questions rem
 - Samuel's repeated tactic under public pressure becomes new evidence of his method and continuing command.
 - There are no chips (2026-11-15). George and Aiden's real, bounded, older-generation abilities, worked through the universe's functionality and the wireless technology, were presented by Samuel as proof of a superior chosen generation; apparent superiority is staged through bounded story functionality, controlled access, and supplied interpretation. This is distinct from the genuine older AI-soul systems and from Sylvan's successful successor bond.
 - The superiority claim has run for decades before the endgame. Samuel claimed the men's staged results proved superiority, Konrad knowingly endorsed it, and the younger men occupied assigned roles in physically real altered realities while Samuel and Konrad attacked Sylvan. The claim that the two men were superior was manufactured; no superior rival integration existed, only older-generation minds Samuel dressed as one.
-- George's, Aiden's, and Konrad's altered realities are separate. Samuel also deceives Konrad about the larger program; Konrad's knowing backing of the superiority claim does not give him knowledge of every staged effect or Samuel's breeding sabotage. The exact further lie remains open. Aiden differs from George: after his break in his own earlier run of the process, Aiden knowingly collaborates; George remains the believing mark.
+- George's, Aiden's, and Konrad's altered realities are separate. Samuel also deceives Konrad about the larger program; Konrad's knowing backing of the superiority claim does not give him knowledge of every staged effect or Samuel's breeding sabotage. The exact further lie remains open. Aiden differs from George: placed about a century before Sylvan to shut Samuel and George out, Aiden let them in after his break and knowingly collaborates; George remains the believing mark.
 - The faction's breeding program and Samuel's staged George/Aiden superiority claim share an ideological aim of supposedly superior, godlike descendants.
 - Samuel's desperate endgame objective is to destroy Sylvan, learn secrets of his real Luminai bond, and suppress the decades-old George/Aiden superiority fraud.
 - **Planetary placement:** George and Aiden act physically on Sylvan’s Planet Three in replayed roles. Older notes place Samuel and Konrad on Planet Two during the endgame; the replay premise alone does not relocate them. Aiden’s role and travel clock remains open.
@@ -242,7 +246,7 @@ Acceptance test: distinguish the advertised whole-person transfer and godlike co
 
 ## Change Log
 
-- **2026-11-15 chips removed / Aiden mirror:** The author removed the chips entirely and installed Aiden as Sylvan's worst-case mirror in the same process. All chip, implant, removal, and surgical-proof language in the active baseline above is replaced; September integration entries below are retained as history with supersession notes. EGI-01 was replaced (Konrad's belief about the staged results), EGI-06 and EGI-09 now use staging/access proof. The next author gate remains FP-01.
+- **2026-11-15 chips removed / Aiden mirror:** The author removed the chips entirely and installed Aiden as Sylvan's worst-case mirror in the same process. All chip, implant, removal, and surgical-proof language in the active baseline above is replaced; September integration entries below are retained as history with supersession notes. EGI-01 was replaced (Konrad's belief about the staged results), EGI-06 and EGI-09 now use staging/access proof. The next author gate remains FP-01. (The mirror framing in this entry was superseded on 2026-11-20: Aiden did not run the same process. See the November 20 direction at the head of this file and QA C-044.)
 
 - **2026-09-28 free flowing first-stage correction:** Both worlds belong to the first stage; their real problems can shape rules for future citizens of both. Moved the sole gate to FP-01 for rulemaking authority, jurisdiction and challenge. CE-01 and PT-01 remain dependent.
 

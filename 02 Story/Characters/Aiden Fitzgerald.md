@@ -2,14 +2,14 @@
 type: character
 status: working
 name_status: established
-updated: 2026-09-21
+updated: 2026-12-01
 character: Aiden Fitzgerald
 roles: Konrad Fitzgerald's son, younger public leader, postwar altered-reality participant
 ---
 
 # Aiden Fitzgerald
 
-## November 15 process mirror — author direction (working)
+## November 20 gatekeeper revision — author direction (working)
 
 Aiden is the gatekeeper who let the enemy in (author revision, 2026-11-20, superseding the same-process framing of 2026-11-15). He did **not** run Sylvan's colonization process. His charge, almost a century before Sylvan's run, was to **shut Samuel Franklin and George White out**. Samuel controls George White outright and used him as the face and instrument to work on Aiden; the way in was seduction, **drugs, perversions, and lies**, so that once Aiden took what was offered he belonged to the secret and the secret belonged to Samuel. Aiden then lied to Konrad that he had resisted and won them their own group. Konrad restarted the breeding program on that lie, Samuel gained control of it through the access that followed, and Aiden kept lying for almost a century, becoming what Konrad is obsessively trying to destroy. At the end he is exposed sabotaging Sylvan to cover the breeding scandal and his own lies. See [[02 Story/Systems/The Process Mirror - Sylvan and Aiden]], [[01 Sessions/Daily/2026-11-20 - Aiden the Gatekeeper - Seduction and the Letting In]], and [[01 Sessions/Daily/2026-11-15 - Chips Removed and the Aiden Mirror]].
 

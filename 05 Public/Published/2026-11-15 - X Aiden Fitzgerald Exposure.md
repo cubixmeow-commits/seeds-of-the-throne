@@ -4,6 +4,7 @@
 - **Published:** 2026-11-15, ~15:31 PT (screenshot from Noa's phone at 15:36 PT showed it 5 minutes old)
 - **Context:** First public post carrying the November 15 direction: chips removed, Aiden as the failed predecessor whose century of lies is about to be exposed. Posted the same day the Seeds site pages were synced to the same account of Aiden.
 - **Archived from:** Noa's screenshot, 2026-11-15. Text only; screenshot stays outside the vault per the images rule.
+- **Framing note (2026-12-01):** the November 15 "failed predecessor" framing above was superseded on 2026-11-20 by the gatekeeper account (QA C-044). This file is kept as the record of what was published.
 
 ---
 

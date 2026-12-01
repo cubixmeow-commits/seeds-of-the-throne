@@ -1,7 +1,7 @@
 ---
 type: context
 status: working
-updated: 2026-09-20
+updated: 2026-12-01
 ---
 
 # Cast
@@ -34,7 +34,7 @@ Konrad's approved late-containment visual identity is an older, tall, broad, cle
 
 ## Aiden Fitzgerald
 
-**Aiden Fitzgerald is Konrad's biological son** and the genuine son previously left unnamed in Konrad's narrow verified family line. He is a younger public leader beneath the older contained-leader layer. After the Great War, Samuel keeps Konrad and Aiden inside an altered reality built from story functionality, false autonomy, reactivated Fitzgerald systems, prophecy, and their obsession with defeating rivals. Samuel directs that structure against Sylvan, and Konrad and Aiden target him before the repeated method is exposed. Aiden's independent knowledge, first attack, public group, and final response remain unresolved.
+**Aiden Fitzgerald is Konrad's biological son** and the genuine son previously left unnamed in Konrad's narrow verified family line. He is a younger public leader beneath the older contained-leader layer. After the Great War, Samuel keeps Konrad and Aiden inside an altered reality built from story functionality, false autonomy, reactivated Fitzgerald systems, prophecy, and their obsession with defeating rivals. Samuel directs that structure against Sylvan, and Konrad and Aiden target him before the repeated method is exposed. Under the November 20 direction, Aiden's charge was to shut Samuel Franklin and George White out, and he let them in: Samuel controls George outright and used him as the face and instrument, and the way in was seduction, drugs, perversions, and lies. Aiden secretly joined the contained criminals and lied to Konrad for almost a century that he had resisted and won them their own group; Konrad restarted the breeding program on that lie, and Samuel took control through it. Aiden is exposed at the end sabotaging Sylvan to cover the breeding scandal. What remains unresolved is narrower: his independent knowledge, first attack, and public group, and what he does after exposure.
 
 ## George White
 

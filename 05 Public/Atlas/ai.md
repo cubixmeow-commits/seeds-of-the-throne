@@ -23,9 +23,9 @@ The developing research model combines a personal neural interface, reciprocal l
 
 With experience, an available artificial information channel might feel increasingly natural. Neuroplasticity helps explain learning that channel. It does not explain how an otherwise undetectable signal enters the nervous system.
 
-## The architecture decision is still open
+## The channel is implant-free; its architecture is still open
 
-An existing working note proposes an implant-free channel learned from infancy. The newer brief explores technologies that often require implanted or body-level interfaces. These are different implementation paths. No silent hardware upgrade has been approved.
+The author settled the hardware question on 2026-11-15: the channel is implant-free, learned from infancy. Implanted or body-level interfaces were considered and rejected; they are not an implementation path awaiting approval. What remains open is the physical architecture of the implant-free channel itself.
 
 Possible tradeoffs include conspicuous equipment versus greater fictional extrapolation; stable local capability versus dependence on the grid; richer feedback versus privacy, fatigue, and calibration costs.
 
