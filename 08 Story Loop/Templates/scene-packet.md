@@ -1,5 +1,6 @@
 ---
 template: scene-packet
+type: scene-packet
 status: active
 authority: non-canon-until-author-gate
 ---

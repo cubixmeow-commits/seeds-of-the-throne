@@ -1,6 +1,6 @@
 ---
 name: format-vault-markdown
-description: Format notes in this vault with correct Obsidian-flavored markdown: wikilinks, embeds, callouts, and frontmatter properties. Use whenever creating or editing vault notes so links, callouts, and properties render and resolve correctly.
+description: "Format notes in this vault with correct Obsidian-flavored markdown: wikilinks, embeds, callouts, and frontmatter properties. Use whenever creating or editing vault notes so links, callouts, and properties render and resolve correctly."
 ---
 
 # Format Vault Markdown

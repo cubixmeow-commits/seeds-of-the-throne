@@ -1,6 +1,7 @@
 ---
 type: story-unit
 unit_id: S-000
+status: pending
 completeness: missing
 authority: unresolved
 run_state: not-started

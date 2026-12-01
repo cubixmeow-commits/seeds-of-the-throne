@@ -1,5 +1,6 @@
 ---
 template: draft-pipeline-run
+type: draft-pipeline-run
 status: active
 authority: final-fiction-remains-author-controlled
 ---

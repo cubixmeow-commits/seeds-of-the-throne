@@ -2,7 +2,7 @@
 type: qa-audit
 status: working
 date: 2026-11-21
-scope: Stage 1 of the structure completion phase (Story Development System): framework audit against the outline tree. Every settled decision placed, every gap named.
+scope: "Stage 1 of the structure completion phase (Story Development System): framework audit against the outline tree. Every settled decision placed, every gap named."
 ---
 
 # Framework Audit — 2026-11-21

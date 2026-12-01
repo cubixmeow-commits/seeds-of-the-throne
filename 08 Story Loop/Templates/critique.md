@@ -1,6 +1,7 @@
 ---
 type: story-loop-critique
 unit_id: S-000
+status: draft
 role: character | causality | continuity | structure
 cycle: 1
 result: pass | revise | author-decision | blocked
