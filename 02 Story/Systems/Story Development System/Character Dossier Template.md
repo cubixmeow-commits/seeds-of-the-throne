@@ -1,3 +1,8 @@
+---
+type: template
+status: working
+---
+
 # Character Dossier Template
 
 Status: working template (Story Development System, 2026-11-21). Built by interview, not trait list: answer the questions in plain words, as the character's record, before writing scenes for them. Story-specific sections follow the interview.

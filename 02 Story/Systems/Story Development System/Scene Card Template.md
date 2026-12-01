@@ -1,3 +1,8 @@
+---
+type: template
+status: working
+---
+
 # Scene Card Template
 
 Status: working template (Story Development System, 2026-11-21). One card per scene, completed before drafting. A scene that cannot fill the "what this scene does" line is filler and is cut or merged.

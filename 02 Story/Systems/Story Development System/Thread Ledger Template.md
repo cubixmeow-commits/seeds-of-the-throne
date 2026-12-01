@@ -1,3 +1,8 @@
+---
+type: template
+status: working
+---
+
 # Thread Ledger Template
 
 Status: working template (Story Development System, 2026-11-21). Every planted thread gets one row when planted. Nothing is planted without a row; no row is allowed to die silently. If a payoff is abandoned, the row is marked rejected with the reason, never deleted.

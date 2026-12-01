@@ -61,6 +61,9 @@ Use [[CHARACTER-IDENTITY-LOCKS]] for the identity hierarchy. World packets follo
 - [[OUTPUT-FORMATS]] — deliverable specifications, metadata, naming, and approval packages.
 - [[VISUAL-WORLD-COMPILER]] — entity graph, packet resolution, surface/hidden civilization rule, era resolution, renderer boundary, and missing-definition reporting.
 - [[FEEDBACK-DRIVEN-SCENES]] — persistent v2 scene cards, reference roles, candidate lineage, author feedback, revision locks, and targeted regeneration.
+- [[ERA-SURFACE-CIVILIZATION-REFERENCE]] — era and surface-civilization reference for generated work.
+- [[VISUAL-BENCHMARK-SUITE]] — the visual benchmark suite.
+- [[LUMINAI-DAEMON-ORIENTATION]] — orientation reference for Luminai and Daemon depiction.
 - [[04 Research/README#Visual World Compiler — Reports 21–30|Visual World Compiler research series]] — reports that must establish evidence and benchmark gates before production behavior expands.
 
 ## Tool workflow

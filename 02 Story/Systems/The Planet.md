@@ -1,7 +1,7 @@
 ---
 type: system
 status: established
-updated: 2026-08-12
+updated: 2026-09-28
 ---
 
 # The Planet

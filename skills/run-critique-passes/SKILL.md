@@ -1,6 +1,6 @@
 ---
 name: run-critique-passes
-description: Run structured critique passes over a draft, plan, or scene set: separate lanes for continuity against settled canon, craft, and a simulated cold reader. Use for the second-pass refinement of substantial deliverables before they reach the author as final.
+description: "Run structured critique passes over a draft, plan, or scene set: separate lanes for continuity against settled canon, craft, and a simulated cold reader. Use for the second-pass refinement of substantial deliverables before they reach the author as final."
 ---
 
 # Run Critique Passes
@@ -19,7 +19,7 @@ Produce a revised deliverable, not a score: each pass names real weaknesses with
 1. Continuity lane: check the draft against settled canon only (established material). Working and proposed material is context, not a constraint.
 2. Craft lane: structure, pacing, clarity, and voice against the project's own standards (Plain Account for explanatory copy; the prose engine's registers for fiction).
 3. Cold reader lane: read as a newcomer with no vault knowledge. Flag anything that only makes sense with context the reader does not have.
-4. Revise the draft against the findings. Deliver the final version with a short list of what the revision changed and any weakness left standing for the author to judge.
+4. Act on the findings according to the material's authority. For an ordinary draft, revise it and deliver the final version with a short list of what the revision changed and any weakness left standing for the author to judge. For author-gated material (canon, compiled notes, accepted decisions), do not revise: deliver the findings with a proposed fix per weakness and name what remains the author's to decide.
 
 ## Output standard
 

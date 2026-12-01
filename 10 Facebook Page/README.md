@@ -11,6 +11,8 @@ The working home, inside the vault, for building the Seeds of the Throne Faceboo
 
 ## Where things live
 - Analysis lives here: the component map, the compatible topics atlas, the audience and content system, the research agenda.
+- The Content Factory lives in `Content Factory/` in this folder (blueprints, the Registry, the Idea Bank, research cards); it is the current priority build.
+- Dated peer and Page research lives in `Daily Research/`.
 - Operations live outside the vault, in the engine's goal workspace (strategy, weekly plan, engine log), because they change daily. The strategy there points back here for the deep material.
 - Post text that has run is archived under 05 Public/Published as usual. Generated images never enter the vault.
 

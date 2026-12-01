@@ -1,7 +1,7 @@
 ---
 type: qa
 status: active
-updated: 2026-11-19
+updated: 2026-11-20
 ---
 
 ## November 19 mental illness framing — refined by author decision

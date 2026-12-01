@@ -43,6 +43,8 @@ A complete causal story map in which every load-bearing unit has:
 - [[08 Story Loop/STORY-MAP|STORY-MAP]] — the master causal backbone and work queue.
 - [[08 Story Loop/DEVELOPMENT-ORCHESTRATOR|DEVELOPMENT-ORCHESTRATOR]] — the end-to-end routing contract.
 - [[08 Story Loop/GAP-ANALYZER|GAP-ANALYZER]] — the front end for prioritizing missing structure.
+- [[08 Story Loop/DEVELOPMENT-PROTOTYPE-STYLE|DEVELOPMENT-PROTOTYPE-STYLE]] — the default development rendering mode: short readable prototypes.
+- [[08 Story Loop/CHARACTER-FACTORY|CHARACTER-FACTORY]] — the character-construction stage in the development pipeline.
 - `Units/` — one durable specification per Story Unit.
 - `Brainstorms/` — prepared context and author questions, followed by extracted decisions.
 - [[08 Story Loop/CREATIVE-POSSIBILITIES-PASS|CREATIVE-POSSIBILITIES-PASS]] — bounded synthesis of recent material into multiple non-canon directions.

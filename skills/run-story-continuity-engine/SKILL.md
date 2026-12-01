@@ -1,6 +1,6 @@
 ---
 name: run-story-continuity-engine
-description: Run deterministic continuity checks over story material: characters acting after their death or exit, payoffs landing before their setups, and stale character knowledge. Use for Book One continuity passes alongside the vault's QA log and who-knows-what-when matrix.
+description: "Run deterministic continuity checks over story material: characters acting after their death or exit, payoffs landing before their setups, and stale character knowledge. Use for Book One continuity passes alongside the vault's QA log and who-knows-what-when matrix."
 ---
 
 # Run Story Continuity Engine
@@ -16,9 +16,10 @@ Catch mechanical continuity breaks that prose reading misses, and log them as QA
 
 ## Workflow
 
+0. Pre-flight: enumerate the artifacts the checks need (scene cards, dossiers, thread ledger, who-knows-what-when matrix, integration register). Any artifact that does not exist, or exists only as a blank template, is itself a structural finding. State plainly which checks are therefore not runnable, and run the rest against the closest compiled material, labeled as a proxy run.
 1. Use the story-skills continuity approach (and its `story` CLI where practical) to scan for: a character appearing after their established death or exit, a payoff occurring before its setup, and knowledge a character uses before they could have learned it.
 2. Cross-check each hit against the vault's own records before reporting it. A hit that the vault already carries as an open item is a confirmation, not a new finding.
-3. Write findings into `07 QA/` in the log's existing format, each with the two passages or notes that conflict and their statuses.
+3. Write findings into `07 QA/` in the log's existing format when the run is authorized to write; on a read-only run, return the findings as a report instead. Each finding carries the two passages or notes that conflict and their statuses.
 4. Leave every resolution to the author. Present findings grouped: new breaks, confirmations of open items, and likely false positives with the reason.
 
 ## Output standard

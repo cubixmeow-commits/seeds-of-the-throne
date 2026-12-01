@@ -21,6 +21,7 @@ The author develops the project Sunday through Thursday. Thursday night's [[Week
 - [[SUBAGENT-PROTOCOL|Seeds Delegation Protocol]] — when and how to delegate independent work while preserving primary-agent authority, canon boundaries, and safe file ownership.
 - [[Weekly Synthesis/README|Weekly Story Synthesis]] — dated end-of-credit-cycle full-vault analysis, ranked development intake, and maintenance recommendations.
 - [[Story Completion Workflow/WORKFLOW|Story Completion Workflow]] — horizontal macro-to-draft task state, dependencies, propagation, regression, and completion tracking.
+- [[Story Completion Workflow/DYNAMIC-WORKSHOP|Dynamic Story Workshop]] — the single active assessment surface; all current workshop questions live here.
 - [[Conversational Authorship Product Direction]] — established market, interaction, Workshop Engine, Composition Engine, and full-manuscript destination for vault functionality.
 - [[Authoring System/README|Conversational Authoring System]] — proposed full-system architecture, author experience, runtime, engine contracts, vertical slice, and roadmap.
 

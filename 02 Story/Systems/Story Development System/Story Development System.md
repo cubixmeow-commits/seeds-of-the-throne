@@ -1,3 +1,8 @@
+---
+type: story-system
+status: working
+---
+
 # Story Development System
 
 Status: working (built 2026-11-21, Noa's direction). This is our own system, assembled in the vault from the valuable parts of the open-source story tools surveyed the same night (Manuskript, novelWriter, bibisco, graphify-novel, oh-story), fitted to the machinery this vault already runs: the Dynamic Story Workshop gates, the prose engine, the POV Campaign Engine, the Component Map, and the QA pass. It exists to carry the structure-completion phase: integrate the surfaced material, complete the beginning, middle, and end architecture, and bring Book One to scene-ready.

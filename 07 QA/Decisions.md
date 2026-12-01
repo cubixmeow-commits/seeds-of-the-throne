@@ -1,13 +1,18 @@
 ---
 type: decisions
 status: active
-updated: 2026-09-28
+updated: 2026-12-01
 ---
 
 ## 2026-11-20 — Aiden the gatekeeper; the same-process framing revised (author decision)
 
 - **Superseded:** the half of the 2026-11-15 mirror direction that put Aiden through the same colonization process as Sylvan, a generation earlier, as its worst-case failure.
 - **Established replacement (working):** Aiden never ran the process. His charge was to shut Samuel Franklin and George White out, and he let them in. Samuel Franklin controls George White; George was the face and instrument Samuel used to manipulate Aiden, never his equal. The way in was seduction: drugs, perversions, and lies, so that once Aiden took what was offered he belonged to the secret and the secret belonged to Samuel; the author chose the mechanism deliberately, a fall built from ordinary real-life dangers. The century lie, the breeding program restarted on it, Samuel's control taken through it, Aiden's endgame sabotage and exposure, and Samuel blaming Aiden and George and reaching for Samuel Jr. all stand unchanged. The mirror survives as a contrast of outcomes, not ordeals. See [[01 Sessions/Daily/2026-11-20 - Aiden the Gatekeeper - Seduction and the Letting In]] and QA C-044.
+
+## 2026-11-19 — Mental illness and villainy rule refined (author decision)
+
+- **Refined rule:** a specific person's condition can be the engine of his own villainy, but never in an absolute or categorical way. Samuel Franklin's sexual perversion and obsession are a type of mental illness and they drive his villainy; not all people with such conditions are villains, and keeping that distinction visible is the point. Diagnosis is neither automatic guilt nor automatic excuse; a person's verdict rests on his choices and conduct.
+- **Superseded:** the earlier absolute line that mental illness is never the engine of villainy, wherever it appeared. See QA C-043 and [[03 Context/RULES]].
 
 ## 2026-11-15 — Chips removed; Aiden mirror installed (author decision)
 
@@ -93,6 +98,11 @@ updated: 2026-09-28
 - **Decision:** The visual language complements the Seeds X banner through deep navy, parchment, antique gold, system blue, and sparse coral or ember points while keeping the photograph dominant and unaltered.
 - **Decision:** Public X copy may prioritize a short constructive story concept. Full capture provenance remains in the episode record rather than being mandatory in every post.
 - **Source:** [[01 Sessions/Daily/2026-09-11 - Surface Archive Public Photography Direction]]
+
+## 2026-09-09 — RW-01 through RW-10 accepted; Samuel's terminal separation (author-accepted)
+
+- **Accepted:** the ten reassessment results RW-01 through RW-10 at macro depth, as recorded in [[03 Context/CURRENT]] (September 9 blocks) and [[07 QA/2026-09-09 - Current Story Reassessment]]. They are accepted foundation and are not reopened by later consolidation.
+- **Terminal separation chain:** Samuel is formally separated from Sylvan and receives **$15 million** to execute his plan independently; he loses access to every process-provided system; his obsessions exhaust the allocation within days; exhaustion triggers immediate processing and full exposure. This supersedes the earlier $1.5 million figure. Source: [[01 Sessions/Daily/2026-09-09 - Samuel Terminal Separation and Self-Destruction Ending]].
 
 ## 2026-09-09 - Retire the 27-task workflow and launch current reassessment
 
