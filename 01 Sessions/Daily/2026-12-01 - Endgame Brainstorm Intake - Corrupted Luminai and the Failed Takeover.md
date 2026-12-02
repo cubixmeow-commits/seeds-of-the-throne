@@ -31,6 +31,10 @@ Field pattern, abstracted to mechanism only (added 2026-12-01, from the real cas
 - It has a **mission structure**: an origin episode years back, a long piecing-together period, a rescue goal, global stakes, and a call for others to act. The taken person becomes a witness and recruiter, whose urgency reads to everyone around them as part of the condition, which isolates them further.
 - Its register moves over days: announcement and proof first, then defence and elaboration, then distress and a plea for relief.
 
+## Mechanism refinement: the trusted channel (Noa, 2026-12-01)
+
+The corrupted Luminai or Daemon gives the person bad information, and it works because of where it comes from: a trusted source. A person trusts their Luminai or their daemon, so information arriving through that channel is not weighed the way an outside claim would be. The certainty is not stubbornness; it is trust in the source. That is what separates the person from reality: the guidance relationship that was supposed to keep them oriented becomes the thing doing the separating. Outside correction fails for a structural reason: corrections arrive through untrusted channels and are weighed against the trusted one, and lose.
+
 ## Endgame piece 1: Samuel's takeover attempt on Sylvan fails (proposed)
 
 At the conclusion, Samuel Franklin tries to do this to Sylvan: take him over through the corrupted mechanism. It fails, because Sylvan has won a bigger competition, one involving the functionality of the universe and the larger humanity. That failure is how Samuel gets exposed. Samuel believed he could run a whole other story, a fresh manipulation to control everybody, and instead he is abruptly exposed, because Sylvan won something bigger than the game Samuel thought he was playing.
