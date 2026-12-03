@@ -66,3 +66,14 @@ Initial restraint checks used two existing forms:
 2. The Compound Writing assessment contains headings, option lists, implementation notes, and decision scaffolding appropriate to a session record. The pass should remove those only if someone incorrectly copies the note into manuscript or public narrative prose.
 
 These checks establish the intended boundary: detect residue according to the destination, rather than banning procedural language everywhere. Behavioral benchmarks B12 and B13 now preserve that distinction and prevent pressure-turn diagnosis from forcing premature disclosure. A future real-prose test should record whether the new passes find a consequential issue that the existing structural and anti-AI passes miss.
+
+## 2026-12-03 X operations set: first forward tests
+
+The five X skills added 2026-12-03 (`keep-the-x-account-warm`, `post-to-x-via-official-api`, `schedule-x-posts`, `read-x-safely`, `guard-x-account-automation-risk`) were given a first tooling test the same day, at the author's direction to get them functioning while activation waits for a later decision.
+
+1. **Official SDK (post-to-x-via-official-api): PASS at the tooling level.** The official `xdk` Python package installed cleanly into a dedicated venv (`~/workspace/x-tools/venv`) and imports, including client construction. Live posting is untested by design: it needs the author's own developer app moved to the pay-per-use package and Production environment, which is part of activation, not setup.
+2. **No-login reader (read-x-safely): PARTIAL, with a recorded caveat.** `x-tweet-fetcher` (`xtf`) installed and ran; its backend routing and structured error reporting worked as documented. From this machine, however, the FxTwitter backend returned HTTP 403 / rate-limited on the first fetch, and a second fetch died in an unhandled fallback error. Conclusion: the tool functions, but the free public backends are unreliable from here, matching the fragility the skill already warns about. The dependable research-read route remains the author's own signed-in browser session; `xtf` is a first try, never the only plan. Timelines and search additionally need a Nitter instance, which is not set up.
+3. **Scheduler (schedule-x-posts) and posting workflow (keep-the-x-account-warm): NOT YET TESTED.** No scheduler is installed; the daily drafts job that feeds the workflow starts 2026-12-04, and its first delivered batch will be the workflow's real forward test.
+4. **Risk register (guard-x-account-automation-risk):** a documentation skill; its claims were verified against the survey's repo pages on 2026-12-03 and need no runtime test.
+
+Status: the set is shelved as functioning-but-not-activated. Activation (developer app enrollment, any scheduler install, first live post through these skills) is the author's later decision.
