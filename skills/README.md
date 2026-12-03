@@ -47,10 +47,17 @@ Each skill name uses lowercase hyphenated words. Each `SKILL.md` begins with YAM
 - [`dedupe-idea-bank`](dedupe-idea-bank/SKILL.md): semantic duplicate checks at Idea Bank intake, so the same topic in new words dies at entry.
 - [`harvest-peer-media`](harvest-peer-media/SKILL.md): harvest peer posts, metadata, and subtitles with yt-dlp for the factory's outlier analysis.
 - [`align-narration-timing`](align-narration-timing/SKILL.md): word-level narration timings via WhisperX for karaoke captions and script-match verification.
+- [`keep-the-x-account-warm`](keep-the-x-account-warm/SKILL.md): run the low-cadence X presence for @realiainreid: draft a small weekly batch of new record-based posts, get the author's approval, post spaced across the week, verify each live.
+- [`post-to-x-via-official-api`](post-to-x-via-official-api/SKILL.md): post through the official X API (XDKs, xurl): pay-per-use enrollment, OAuth, media upload, threads by reply-chaining, rate-limit handling.
+- [`schedule-x-posts`](schedule-x-posts/SKILL.md): choose and run a self-hosted X scheduler (Postiz, Shoutrrr, TryPost, or cron plus the API) on official rails, with an auditable queue.
+- [`read-x-safely`](read-x-safely/SKILL.md): read X for research without risking the author's account: no-login readers first, the author's own session second, narrow billed API reads third.
+- [`guard-x-account-automation-risk`](guard-x-account-automation-risk/SKILL.md): the X automation risk register: unofficial routes, lock and suspension patterns, and the rules keeping @realiainreid on official rails.
 
 The initial story-workflow set was structurally validated and forward-tested on 2026-08-11. The image system was added and validated on 2026-08-12. The coaching skill was added on 2026-08-15. The prose skill was expanded into a modular writing and regression-testing system on 2026-08-18 and refined with controlled human variance on 2026-08-19. The coded website-design skill was added on 2026-09-08 after the author rejected a prose-and-mockup-led visual implementation. Test results are recorded in `07 QA/Shared Skill Tests.md`.
 
 A general-methods set was added on 2026-12-01, adapted from a verified survey of free, open-source agent skills and utilities (each skill's References names its upstream source and license): vault formatting and web capture (Obsidian skills, Trafilatura), document conversion (MarkItDown), a deterministic story continuity engine (story-skills), critique passes (creative-writing-skills, selectively), claim verification (daymade fact-checker), and factory utilities (Repomix, SemHash, yt-dlp, WhisperX). These are methods only; none carries story authority, and each still needs a forward test on a real task before it is treated as dependable.
+
+An X operations set was added on 2026-12-03, adapted from a verified three-lane survey of GitHub repositories for X posting and automation (official API clients, self-hosted schedulers, unofficial and agent routes; full report in `~/workspace/research_notes/github-x-automation-survey-2026-12-03/report.md`). The set is sized to the author's direction that day: @realiainreid stays on official rails at a few approved posts a week while the focus is on Purrnia. Each skill still needs a forward test on a real task before it is treated as dependable.
 
 ## Creating a skill
 
