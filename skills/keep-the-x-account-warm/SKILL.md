@@ -13,13 +13,13 @@ Keep @realiainreid visibly alive with a few good posts a week while the author's
 
 - The current X strategy (X Plan v2, Profile First): community integration before promotion; sell the idea-space, not a book that does not exist yet.
 - The standing content rules: X work is exclusively NEW content (never republish vault-flagged backlog; the vault's publication index is stale). Explanatory posts use the Plain Account style. No em dashes in social copy. Story-adjacent drafts must read as fiction when viewed alone in a screenshot.
-- The author's approval: a batch is approved as a batch, with exact texts. Approval of one batch does not carry to the next.
+- The author's approval: candidates are approved individually when the authors pick them from the daily drafts, in exact final wording. Approval of one draft does not carry to any other.
 
 ## Workflow
 
-1. Draft the week's batch (default three posts) from the documented RV/AP record and the authors' shared reading, each post self-contained and checkable. Prefer record posts with a named source; community questions are welcome when genuine.
-2. Present the batch to the author with exact texts and proposed days. Post nothing before approval.
-3. Post through an approved route only (see `post-to-x-via-official-api`, `schedule-x-posts`, and the author's own signed-in browser session, which is the current working route). Space posts across the week; never burst them.
+1. Every day, draft three fresh candidates (the `x-daily-drafts` job) from the documented RV/AP record and the authors' shared reading, each self-contained and checkable, and deliver them to the authors to poke at. Check the running drafts log first so candidates do not repeat.
+2. The authors poke: pick, edit, or pass. Only picked drafts, in their final approved wording, may post. A pass is not a backlog; unpicked drafts are not re-offered.
+3. Post the picked drafts spaced across the week (a few a week is the cadence, not all of them) through an approved route only (see `post-to-x-via-official-api`, `schedule-x-posts`, and the author's own signed-in browser session, which is the current working route). Never burst them.
 4. Verify each post live after publishing (read it back on the account) and log it: date, text, route, post URL.
 5. Note replies and notable engagement for the author; replying stays a human decision, not part of the warm-up cadence.
 
