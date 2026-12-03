@@ -77,3 +77,5 @@ The five X skills added 2026-12-03 (`keep-the-x-account-warm`, `post-to-x-via-of
 4. **Risk register (guard-x-account-automation-risk):** a documentation skill; its claims were verified against the survey's repo pages on 2026-12-03 and need no runtime test.
 
 Status: the set is shelved as functioning-but-not-activated. Activation (developer app enrollment, any scheduler install, first live post through these skills) is the author's later decision.
+
+**Correction, later the same day (2026-12-03):** the author narrowed the set: "No, no sdk or api, just post creation, remove those." The four automation skills (`post-to-x-via-official-api`, `schedule-x-posts`, `read-x-safely`, `guard-x-account-automation-risk`) were removed from the vault, the test venv was deleted, and `keep-the-x-account-warm` was rewritten as a post-creation-only skill: daily candidates, authors pick, picked posts go out by hand through the author's own session. The test results above stand as the record of what was tried; the survey report stays in `~/workspace/research_notes/` as background.
